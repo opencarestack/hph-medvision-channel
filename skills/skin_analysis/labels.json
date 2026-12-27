@@ -5,17 +5,17 @@
   "classes": [
     {
       "index": 0,
-      "name": "melanocytic_nevi",
-      "display_name": "Melanocytic Nevus",
-      "snomed_code": "400010006",
-      "snomed_display": "Melanocytic nevus"
-    },
-    {
-      "index": 1,
       "name": "melanoma",
       "display_name": "Melanoma",
       "snomed_code": "372244006",
       "snomed_display": "Malignant melanoma"
+    },
+    {
+      "index": 1,
+      "name": "melanocytic_nevi",
+      "display_name": "Melanocytic Nevus",
+      "snomed_code": "400010006",
+      "snomed_display": "Melanocytic nevus"
     },
     {
       "index": 2,
