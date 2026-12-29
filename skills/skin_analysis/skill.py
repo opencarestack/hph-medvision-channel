@@ -48,7 +48,7 @@ _MODEL_ID = 'dinov2_vits14_skin_v1'
 _MODEL_URL = (
     'https://github.com/ChandanKT-git/'
     'hph-medvision-channel/releases/download/'
-    'v0.1.0-models/dinov2_vits14_skin.pth'
+    'v0.1.0-models/dinov2_vits14_skin_v1.pth'
 )
 
 _MODEL_SHA256 = (
